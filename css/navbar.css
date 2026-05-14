@@ -1,0 +1,53 @@
+/* Navbar styling */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    /* padding: 0;margin: 0; */
+    background-color: #e0d9d9;
+    /* width: 100vw; */
+}
+
+.logo a {
+    font-family: 'Charm', cursive;
+    font-size: 28px;
+    text-decoration: none;
+    color: #333;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 4rem;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    
+}
+
+
+.nav-links li a:hover {
+    /* color: #ff4081; */
+    color: green;
+}
+
+.nav-links svg {
+    display: inline-block;
+    vertical-align: middle;
+    /* color: red; */
+    
+}
+ .logoutweb  svg{
+    color: red;
+ }
+
+ .logoutweb svg:hover{
+    color: rgb(151, 9, 9);
+ }

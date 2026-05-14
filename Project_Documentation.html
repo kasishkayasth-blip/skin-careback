@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DailyGlow Project Documentation</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #00B140;
+            --text: #333;
+            --bg: #fff;
+        }
+        * { box-sizing: border-box; }
+        body { font-family: 'Roboto', sans-serif; line-height: 1.6; color: var(--text); padding: 0; margin: 0; background: #f4f4f4; }
+        .page { background: white; width: 210mm; min-height: 297mm; padding: 20mm; margin: 20px auto; box-shadow: 0 0 10px rgba(0,0,0,0.1); position: relative; }
+        
+        /* Cover Page */
+        .cover { text-align: center; padding-top: 50mm; }
+        .cover h1 { font-family: 'Cinzel', serif; font-size: 48px; color: var(--primary); margin-bottom: 20px; }
+        .cover h2 { font-size: 24px; color: #555; }
+        .cover .meta { margin-top: 50mm; font-size: 18px; }
+        
+        h2 { font-family: 'Cinzel', serif; color: var(--primary); border-bottom: 2px solid var(--primary); padding-bottom: 10px; margin-top: 40px; }
+        h3 { color: #555; margin-top: 30px; }
+        p { margin-bottom: 15px; text-align: justify; }
+        
+        .image-container { text-align: center; margin: 30px 0; }
+        .image-container img { max-width: 100%; border: 1px solid #ddd; padding: 10px; }
+        .image-caption { font-size: 14px; color: #777; margin-top: 10px; }
+        
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        table th, table td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        table th { background: #f9f9f9; color: var(--primary); }
+
+        .btn-print { position: fixed; top: 20px; right: 20px; padding: 10px 20px; background: var(--primary); color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+        @media print { .btn-print { display: none; } body { background: none; } .page { margin: 0; box-shadow: none; border: none; } }
+    </style>
+</head>
+<body>
+
+<button class="btn-print" onclick="window.print()">Print to PDF / Save for Word</button>
+
+<div class="page">
+    <div class="cover">
+        <h1>DAILYGLOW</h1>
+        <h2>Skincare E-commerce Platform</h2>
+        <div class="meta">
+            <p><strong>Developed By:</strong> Kasish Kayasth</p>
+            <p><strong>Course:</strong> Bachelor of Computer Application (B.C.A.)</p>
+            <p><strong>Semester:</strong> VI</p>
+            <p><strong>College:</strong> CASPS Chikhli</p>
+            <p><strong>Academic Year:</strong> 2025-2026</p>
+        </div>
+    </div>
+</div>
+
+<div class="page">
+    <h2>1. CERTIFICATE</h2>
+    <p>Please insert your <strong>Certificate Image</strong> here after printing or by replacing the placeholder below.</p>
+    <div class="image-container" style="height: 400px; border: 2px dashed #ccc; display: flex; align-items: center; justify-content: center;">
+        <p style="color: #999;">[CERTIFICATE IMAGE PLACEHOLDER]</p>
+    </div>
+</div>
+
+<div class="page">
+    <h2>2. INTRODUCTION</h2>
+    <p>DailyGlow is a specialized e-commerce web application designed to provide high-quality skincare products to consumers via a secure and intuitive interface. The project utilizes PHP for backend logic, MySQL for data persistence, and PHPMailer to handle automated transactional emails.</p>
+    
+    <h3>Key Features:</h3>
+    <ul>
+        <li>Secure User Registration and Authentication.</li>
+        <li>Automated Welcome Emails and Order Invoices.</li>
+        <li>Dynamic Product Categories and Filtering.</li>
+        <li>Amazon-style Order History with Detailed Tracking.</li>
+        <li>Admin Dashboard for Inventory and Order Management.</li>
+    </ul>
+</div>
+
+<div class="page">
+    <h2>3. SYSTEM DESIGN (ER DIAGRAM)</h2>
+    <p>The Entity-Relationship (ER) diagram represents the logical structure of the database. It shows how User, Product, Order, and Admin entities interact.</p>
+    <div class="image-container">
+        <img src="documentation_assets/er_diagram.png" alt="ER Diagram">
+        <div class="image-caption">Figure 1: DailyGlow Entity-Relationship Diagram (Chen's Notation)</div>
+    </div>
+</div>
+
+<div class="page">
+    <h2>4. DATA FLOW DIAGRAMS (LEVEL 0 & 1)</h2>
+    <h3>4.1 Level 0: Context Diagram</h3>
+    <p>The Context Diagram shows the external entities (User and Admin) and their interactions with the global DailyGlow System.</p>
+    <div class="image-container">
+        <img src="documentation_assets/dfd_level0.png" alt="DFD Level 0">
+        <div class="image-caption">Figure 2: DFD Level 0 - Context Diagram</div>
+    </div>
+    
+    <h3>4.2 Level 1: System Processes</h3>
+    <p>Level 1 breaks down the system into core functional processes like authentication and checkout.</p>
+    <div class="image-container">
+        <img src="documentation_assets/dfd_level1.png" alt="DFD Level 1">
+        <div class="image-caption">Figure 3: DFD Level 1 - Major Processes</div>
+    </div>
+</div>
+
+<div class="page">
+    <h2>5. DETAILED DATA FLOW (LEVEL 2)</h2>
+    <p>Level 2 focuses on the complex logic of the Checkout and Payment verification process.</p>
+    <div class="image-container">
+        <img src="documentation_assets/dfd_level2.png" alt="DFD Level 2">
+        <div class="image-caption">Figure 4: DFD Level 2 - Detailed Checkout Process</div>
+    </div>
+</div>
+
+<div class="page">
+    <h2>6. CONCLUSION</h2>
+    <p>The DailyGlow project successfully fulfills all the requirements of a modern e-commerce platform. It provides a real-world example of how full-stack technologies can be integrated to solve business problems. The modular design allows for future scalability, such as adding a mobile app or expanding the payment gateway integration.</p>
+</div>
+
+</body>
+</html>

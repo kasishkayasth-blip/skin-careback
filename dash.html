@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard | Glow Daily</title>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+  }
+
+  body {
+    display: flex;
+    min-height: 100vh;
+    background-color: #f5f6fa;
+  }
+
+  /* Sidebar */
+  .sidebar {
+    width: 250px;
+    /* background-color: #00B140; */
+    background-color: #333;
+    /* color: #fff; */
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .sidebar h2 {
+    text-align: center;
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+    color: #f7c6d9;
+  }
+
+  .sidebar a {
+    color: #ddd;
+    text-decoration: none;
+    padding: 12px 15px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    display: block;
+    
+  }
+
+  .sidebar a:hover {
+    background-color: #f7c6d9;
+    color: #00B140 ;
+    font-weight: 500;
+  }
+
+  /* Main Content */
+  .main-content {
+    flex: 1;
+    padding: 30px;
+  }
+
+  .main-content header {
+    background-color: #fff;
+    padding: 15px 25px;
+    border-radius: 12px;
+    /* box-shadow: 0 2px 5px rgba(0,0,0,0.1); */
+    margin-bottom: 30px;
+  }
+
+  .main-content header h1 {
+    font-size: 1.8rem;
+    color: #333;
+  }
+
+  /* Dashboard Cards */
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+  }
+
+  .card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    transition: 0.3s;
+  }
+
+  .card:hover {
+    transform: translateY(-5px);
+  }
+
+  .card h3 {
+    color: #333;
+    margin-bottom: 10px;
+  }
+
+  .card p {
+    color: #777;
+    font-size: 0.95rem;
+  }
+</style>
+</head>
+<body>
+
+  <div class="sidebar">
+    <h2>Admin Panel</h2>
+
+    <a href="#">Dashboard</a>
+    <a href="#">specialcollection</a>
+    <a href="#">Serum</a>
+    <a href="#">Face Mask</a>
+    <a href="#">Oily Skin</a>
+    <a href="#">Body Care</a>
+    <a href="#">Cleanser</a>
+    <a href="#">Exfoliator</a>
+    <a href="#">Eye Care</a>
+    <a href="#">Lip Care</a>
+    <a href="#">Moisturizer</a>
+    <a href="#">Scrub</a>
+    <a href="#">Sunscreen</a>
+    <a href="#">Tan Remove</a>
+    <a href="#">Cart</a>
+    <a href="#">Contact Us</a>
+  </div>
+
+  <div class="main-content">
+    <header>
+      <h1>Welcome, Admin 👋</h1>
+    </header>
+
+    <section class="cards">
+      <div class="card">
+        <h3>Total Products</h3>
+        <p>128 Items</p>
+      </div>
+      <div class="card">
+        <h3>Orders</h3>
+        <p>42 Pending</p>
+      </div>
+      <div class="card">
+        <h3>Users</h3>
+        <p>320 Registered</p>
+      </div>
+      <div class="card">
+        <h3>Messages</h3>
+        <p>8 New</p>
+      </div>
+    </section>
+  </div>
+
+</body>
+</html>

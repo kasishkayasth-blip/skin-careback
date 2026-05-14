@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DailyGlow Project Presentation</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Oswald:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root { --primary: #00B140; --bg: #0b0b0b; --text: #fff; }
+        * { margin:0; padding:0; box-sizing: border-box; }
+        body { background: var(--bg); color: var(--text); font-family: 'Oswald', sans-serif; overflow: hidden; }
+        
+        .slides-container { display: flex; transition: transform 0.6s cubic-bezier(0.77, 0, 0.175, 1); width: 1000vw; height: 100vh; }
+        .slide { width: 100vw; height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 60px; position: relative; }
+        
+        h1 { font-family: 'Cinzel', serif; font-size: 5rem; color: var(--primary); margin-bottom: 20px; text-transform: uppercase; }
+        h2 { font-family: 'Cinzel', serif; font-size: 3rem; margin-bottom: 30px; border-bottom: 3px solid var(--primary); display: inline-block; padding-bottom: 5px; }
+        p, li { font-size: 1.8rem; line-height: 1.4; color: #ccc; }
+        ul { text-align: left; }
+        
+        .image-box { background: white; padding: 15px; border-radius: 10px; margin-top: 20px; max-height: 60vh; }
+        .image-box img { max-height: 55vh; width: auto; max-width: 100%; }
+
+        .controls { position: fixed; bottom: 30px; left: 50%; transform: translateX(-50%); display: flex; gap: 20px; z-index: 100; }
+        .btn { padding: 10px 20px; background: rgba(255,255,255,0.1); border: 1px solid var(--primary); color: white; cursor: pointer; border-radius: 5px; font-weight: bold; }
+        .btn:hover { background: var(--primary); }
+        
+        .footer { position: fixed; bottom: 10px; right: 20px; font-size: 14px; opacity: 0.5; }
+    </style>
+</head>
+<body>
+
+<div class="slides-container" id="container">
+    <!-- Slide 1: Cover -->
+    <div class="slide">
+        <p style="letter-spacing: 5px; margin-bottom: 10px;">PROJECT PRESENTATION</p>
+        <h1>DAILYGLOW</h1>
+        <p>Premium Skincare E-commerce Solution</p>
+        <div style="margin-top: 60px; text-align: center;">
+            <p><strong>Developed By:</strong> Kasish Kayasth</p>
+            <p><strong>Guided By:</strong> Dept. of BCA, CASPS Chikhli</p>
+        </div>
+    </div>
+
+    <!-- Slide 2: Tech Stack -->
+    <div class="slide">
+        <h2>Technology Stack</h2>
+        <ul style="list-style: none; text-align: center;">
+            <li style="margin: 10px 0;">🟢 <strong style="color:var(--primary)">Backend:</strong> PHP 8.0 & MySQL Database</li>
+            <li style="margin: 10px 0;">🟢 <strong style="color:var(--primary)">Frontend:</strong> HTML5, CSS3, JavaScript (jQuery)</li>
+            <li style="margin: 10px 0;">🟢 <strong style="color:var(--primary)">Emailing:</strong> PHPMailer SMTP Integration</li>
+            <li style="margin: 10px 0;">🟢 <strong style="color:var(--primary)">Server:</strong> WAMP Stack Architecture</li>
+        </ul>
+    </div>
+
+    <!-- Slide 3: ER Diagram -->
+    <div class="slide">
+        <h2>Database Design (ERD)</h2>
+        <div class="image-box">
+            <img src="documentation_assets/er_diagram.png" alt="ERD">
+        </div>
+        <p style="margin-top:10px; font-size:1rem;">Structural mapped relationship of entities.</p>
+    </div>
+
+    <!-- Slide 4: DFD Level 0 -->
+    <div class="slide">
+        <h2>System Context (DFD Level 0)</h2>
+        <div class="image-box">
+            <img src="documentation_assets/dfd_level0.png" alt="DFD 0">
+        </div>
+    </div>
+
+    <!-- Slide 5: DFD Level 1 -->
+    <div class="slide">
+        <h2>Process Flow (DFD Level 1)</h2>
+        <div class="image-box">
+            <img src="documentation_assets/dfd_level1.png" alt="DFD 1">
+        </div>
+    </div>
+
+    <!-- Slide 6: DFD Level 2 -->
+    <div class="slide">
+        <h2>Operations Depth (DFD Level 2)</h2>
+        <div class="image-box">
+            <img src="documentation_assets/dfd_level2.png" alt="DFD 2">
+        </div>
+    </div>
+
+    <!-- Slide 7: Unique Features -->
+    <div class="slide">
+        <h2>System Highlights</h2>
+        <ul>
+            <li style="margin-bottom: 15px;">🛍️ <strong>Amazon-style Order History:</strong> Detailed purchase tracking with images.</li>
+            <li style="margin-bottom: 15px;">📧 <strong>Automated Notifications:</strong> Real-time emails for Invoices and Signups.</li>
+            <li style="margin-bottom: 15px;">🔐 <strong>Admin Control:</strong> Secure management of inventory and inquiries.</li>
+            <li style="margin-bottom: 15px;">📱 <strong>Dynamic UI:</strong> Luxury aesthetics with seamless category navigation.</li>
+        </ul>
+    </div>
+
+    <!-- Slide 8: Conclusion -->
+    <div class="slide">
+        <h2>Conclusion</h2>
+        <p style="max-width: 800px; text-align: center;">DailyGlow succeeds in delivering a professional-grade e-commerce experience. It demonstrates effective integration of server-side scripting, relational databases, and automated external communication APIs.</p>
+        <h1 style="font-size: 3rem; margin-top: 50px;">THANK YOU!</h1>
+    </div>
+</div>
+
+<div class="controls">
+    <button class="btn" onclick="move(-1)">PREVIOUS</button>
+    <button class="btn" onclick="move(1)">NEXT</button>
+</div>
+
+<div class="footer">Use Left/Right Arrow Keys to Navigate</div>
+
+<script>
+    let currentSlide = 0;
+    const container = document.getElementById('container');
+    const totalSlides = 8;
+
+    function move(dir) {
+        currentSlide = Math.max(0, Math.min(totalSlides - 1, currentSlide + dir));
+        container.style.transform = `translateX(-${currentSlide * 100}vw)`;
+    }
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowRight') move(1);
+        if (e.key === 'ArrowLeft') move(-1);
+    });
+</script>
+
+</body>
+</html>
